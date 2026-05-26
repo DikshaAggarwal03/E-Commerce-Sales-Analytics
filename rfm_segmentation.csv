@@ -1,0 +1,989 @@
+customer_id,recency,frequency,monetary,R_score,F_score,M_score,RFM_score,customer_segment
+C0001,78,5,229440.0,3,3,4,10,Champions
+C0002,67,5,73127.0,3,3,3,9,Loyal Customers
+C0003,298,5,49058.5,1,3,2,6,Potential Loyalists
+C0004,43,6,147641.5,4,4,4,12,Champions
+C0005,250,3,20157.5,2,1,1,4,At Risk
+C0006,179,2,15125.0,2,1,1,4,At Risk
+C0008,504,4,46701.0,1,2,2,5,At Risk
+C0009,135,8,66083.0,2,4,3,9,Loyal Customers
+C0010,13,3,71061.5,4,1,3,8,Loyal Customers
+C0011,427,4,28545.0,1,2,2,5,At Risk
+C0012,137,5,276319.0,2,3,4,9,Loyal Customers
+C0013,114,5,64116.0,3,3,3,9,Loyal Customers
+C0014,382,2,11928.0,1,1,1,3,Lost Customers
+C0015,100,6,324463.0,3,4,4,11,Champions
+C0016,99,4,71905.0,3,2,3,8,Loyal Customers
+C0017,611,1,154746.0,1,1,4,6,Potential Loyalists
+C0018,394,2,19563.0,1,1,1,3,Lost Customers
+C0019,72,4,40908.0,3,2,2,7,Potential Loyalists
+C0020,40,5,144657.0,4,3,4,11,Champions
+C0021,88,3,39620.0,3,1,2,6,Potential Loyalists
+C0022,93,4,96442.0,3,2,3,8,Loyal Customers
+C0023,28,7,78689.5,4,4,3,11,Champions
+C0024,39,3,21202.0,4,1,1,6,Potential Loyalists
+C0025,367,2,6750.0,1,1,1,3,Lost Customers
+C0026,357,1,13843.0,1,1,1,3,Lost Customers
+C0027,259,5,183588.0,1,3,4,8,Loyal Customers
+C0028,548,2,7758.0,1,1,1,3,Lost Customers
+C0029,130,3,82042.0,3,1,3,7,Potential Loyalists
+C0030,26,1,3990.0,4,1,1,6,Potential Loyalists
+C0031,67,5,90580.5,3,3,3,9,Loyal Customers
+C0032,25,5,66006.5,4,3,3,10,Champions
+C0033,51,2,11171.0,4,1,1,6,Potential Loyalists
+C0034,1,7,130019.0,4,4,4,12,Champions
+C0035,132,5,210775.0,2,3,4,9,Loyal Customers
+C0036,624,3,89153.0,1,1,3,5,At Risk
+C0037,206,2,5280.0,2,1,1,4,At Risk
+C0038,239,4,117517.5,2,2,3,7,Potential Loyalists
+C0039,334,3,12370.0,1,1,1,3,Lost Customers
+C0040,444,2,39582.0,1,1,2,4,At Risk
+C0041,20,2,3896.0,4,1,1,6,Potential Loyalists
+C0042,77,6,275281.5,3,4,4,11,Champions
+C0043,36,4,22171.0,4,2,1,7,Potential Loyalists
+C0044,136,5,38405.0,2,3,2,7,Potential Loyalists
+C0045,129,3,30196.0,3,1,2,6,Potential Loyalists
+C0046,402,5,139574.5,1,3,4,8,Loyal Customers
+C0047,588,1,61088.0,1,1,2,4,At Risk
+C0048,101,2,3688.0,3,1,1,5,At Risk
+C0049,50,3,128384.0,4,1,4,9,Loyal Customers
+C0050,286,2,2131.0,1,1,1,3,Lost Customers
+C0051,29,4,54567.0,4,2,2,8,Loyal Customers
+C0052,42,7,122278.0,4,4,3,11,Champions
+C0053,39,3,25423.0,4,1,1,6,Potential Loyalists
+C0054,181,3,111390.0,2,1,3,6,Potential Loyalists
+C0055,42,3,26340.0,4,1,1,6,Potential Loyalists
+C0056,134,7,260371.0,2,4,4,10,Champions
+C0057,424,3,17196.0,1,1,1,3,Lost Customers
+C0058,5,5,232677.0,4,3,4,11,Champions
+C0059,71,1,4158.0,3,1,1,5,At Risk
+C0060,442,2,43785.5,1,1,2,4,At Risk
+C0061,12,4,122808.0,4,2,3,9,Loyal Customers
+C0062,207,5,34528.0,2,3,2,7,Potential Loyalists
+C0063,510,4,87776.0,1,2,3,6,Potential Loyalists
+C0064,60,1,98633.0,3,1,3,7,Potential Loyalists
+C0065,220,2,15654.5,2,1,1,4,At Risk
+C0066,72,5,220836.5,3,3,4,10,Champions
+C0067,283,5,46473.0,1,3,2,6,Potential Loyalists
+C0068,289,4,139505.0,1,2,4,7,Potential Loyalists
+C0069,296,5,122508.5,1,3,3,7,Potential Loyalists
+C0070,24,7,71206.0,4,4,3,11,Champions
+C0071,40,2,115545.0,4,1,3,8,Loyal Customers
+C0072,90,4,64771.0,3,2,3,8,Loyal Customers
+C0073,127,4,120971.0,3,2,3,8,Loyal Customers
+C0074,41,2,14305.0,4,1,1,6,Potential Loyalists
+C0075,121,3,26054.0,3,1,1,5,At Risk
+C0076,119,1,50302.0,3,1,2,6,Potential Loyalists
+C0077,466,1,11768.0,1,1,1,3,Lost Customers
+C0078,31,5,189428.5,4,3,4,11,Champions
+C0079,4,4,28976.0,4,2,2,8,Loyal Customers
+C0080,119,5,115290.0,3,3,3,9,Loyal Customers
+C0081,56,4,138103.0,3,2,4,9,Loyal Customers
+C0082,194,3,19788.0,2,1,1,4,At Risk
+C0083,65,7,97908.0,3,4,3,10,Champions
+C0084,129,1,5334.0,3,1,1,5,At Risk
+C0085,395,4,46269.0,1,2,2,5,At Risk
+C0086,82,3,19926.0,3,1,1,5,At Risk
+C0087,18,4,44985.0,4,2,2,8,Loyal Customers
+C0088,13,7,95560.0,4,4,3,11,Champions
+C0089,171,1,6720.0,2,1,1,4,At Risk
+C0090,509,2,75135.0,1,1,3,5,At Risk
+C0091,138,6,119455.5,2,4,3,9,Loyal Customers
+C0092,117,6,76526.5,3,4,3,10,Champions
+C0093,208,5,180254.5,2,3,4,9,Loyal Customers
+C0094,109,1,1248.0,3,1,1,5,At Risk
+C0095,96,3,21050.0,3,1,1,5,At Risk
+C0096,425,2,26502.0,1,1,1,3,Lost Customers
+C0097,56,5,67320.0,3,3,3,9,Loyal Customers
+C0098,125,2,8106.0,3,1,1,5,At Risk
+C0099,218,2,64528.0,2,1,3,6,Potential Loyalists
+C0101,29,4,117311.5,4,2,3,9,Loyal Customers
+C0102,344,2,1653.5,1,1,1,3,Lost Customers
+C0103,271,4,79240.0,1,2,3,6,Potential Loyalists
+C0104,129,2,8985.0,3,1,1,5,At Risk
+C0105,2,4,257581.0,4,2,4,10,Champions
+C0106,135,3,83239.5,2,1,3,6,Potential Loyalists
+C0107,127,6,52524.0,3,4,2,9,Loyal Customers
+C0108,86,4,134207.5,3,2,4,9,Loyal Customers
+C0109,104,6,71324.0,3,4,3,10,Champions
+C0110,546,2,110171.0,1,1,3,5,At Risk
+C0111,132,6,181562.0,2,4,4,10,Champions
+C0112,113,2,40044.0,3,1,2,6,Potential Loyalists
+C0113,543,4,31509.0,1,2,2,5,At Risk
+C0114,261,3,24615.0,1,1,1,3,Lost Customers
+C0115,428,1,5389.5,1,1,1,3,Lost Customers
+C0116,230,3,10994.0,2,1,1,4,At Risk
+C0117,519,2,113074.0,1,1,3,5,At Risk
+C0118,213,5,178654.5,2,3,4,9,Loyal Customers
+C0119,205,3,32395.0,2,1,2,5,At Risk
+C0120,25,2,159687.0,4,1,4,9,Loyal Customers
+C0121,17,5,21987.5,4,3,1,8,Loyal Customers
+C0122,700,1,31271.5,1,1,2,4,At Risk
+C0123,612,3,70863.0,1,1,3,5,At Risk
+C0124,459,2,16812.0,1,1,1,3,Lost Customers
+C0126,140,3,35706.0,2,1,2,5,At Risk
+C0127,226,6,70876.5,2,4,3,9,Loyal Customers
+C0128,29,4,40484.0,4,2,2,8,Loyal Customers
+C0129,344,4,66942.0,1,2,3,6,Potential Loyalists
+C0130,113,3,89123.0,3,1,3,7,Potential Loyalists
+C0131,36,3,30320.0,4,1,2,7,Potential Loyalists
+C0132,434,1,154290.0,1,1,4,6,Potential Loyalists
+C0133,24,2,80239.0,4,1,3,8,Loyal Customers
+C0134,164,3,82376.0,2,1,3,6,Potential Loyalists
+C0135,8,4,80208.0,4,2,3,9,Loyal Customers
+C0136,13,4,143945.5,4,2,4,10,Champions
+C0137,168,2,39729.0,2,1,2,5,At Risk
+C0138,52,5,24543.0,4,3,1,8,Loyal Customers
+C0139,2,6,320845.0,4,4,4,12,Champions
+C0140,54,6,32303.5,4,4,2,10,Champions
+C0141,71,3,22659.0,3,1,1,5,At Risk
+C0142,174,2,12838.0,2,1,1,4,At Risk
+C0143,132,6,261766.0,2,4,4,10,Champions
+C0144,102,5,37872.5,3,3,2,8,Loyal Customers
+C0145,128,6,113412.0,3,4,3,10,Champions
+C0146,256,3,14742.0,1,1,1,3,Lost Customers
+C0147,74,3,86261.0,3,1,3,7,Potential Loyalists
+C0148,252,3,15552.0,1,1,1,3,Lost Customers
+C0149,278,3,100224.0,1,1,3,5,At Risk
+C0150,76,7,124184.0,3,4,3,10,Champions
+C0151,478,3,8972.0,1,1,1,3,Lost Customers
+C0152,223,6,74436.0,2,4,3,9,Loyal Customers
+C0153,73,4,364651.0,3,2,4,9,Loyal Customers
+C0154,81,3,54790.0,3,2,2,7,Potential Loyalists
+C0155,13,5,210305.0,4,3,4,11,Champions
+C0156,126,4,65833.0,3,2,3,8,Loyal Customers
+C0157,165,4,190001.0,2,2,4,8,Loyal Customers
+C0158,224,6,303323.0,2,4,4,10,Champions
+C0159,129,3,109694.0,3,2,3,8,Loyal Customers
+C0160,196,6,129011.0,2,4,4,10,Champions
+C0161,216,3,43033.5,2,2,2,6,Potential Loyalists
+C0162,208,3,40153.0,2,2,2,6,Potential Loyalists
+C0163,236,7,59521.0,2,4,2,8,Loyal Customers
+C0164,11,5,124242.0,4,3,3,10,Champions
+C0165,170,4,100677.0,2,2,3,7,Potential Loyalists
+C0166,19,4,54879.5,4,2,2,8,Loyal Customers
+C0167,99,2,46177.0,3,1,2,6,Potential Loyalists
+C0168,9,4,31957.0,4,2,2,8,Loyal Customers
+C0169,72,4,36716.0,3,2,2,7,Potential Loyalists
+C0170,190,7,68903.0,2,4,3,9,Loyal Customers
+C0171,116,4,54195.0,3,2,2,7,Potential Loyalists
+C0172,29,4,36092.5,4,2,2,8,Loyal Customers
+C0173,143,5,31960.5,2,3,2,7,Potential Loyalists
+C0174,445,4,162207.0,1,2,4,7,Potential Loyalists
+C0175,152,6,73002.5,2,4,3,9,Loyal Customers
+C0176,177,4,9439.0,2,2,1,5,At Risk
+C0177,383,2,4880.5,1,1,1,3,Lost Customers
+C0178,188,5,17815.0,2,3,1,6,Potential Loyalists
+C0179,5,6,192238.0,4,4,4,12,Champions
+C0180,142,6,76294.0,2,4,3,9,Loyal Customers
+C0181,72,5,214428.5,3,3,4,10,Champions
+C0182,87,6,59129.0,3,4,2,9,Loyal Customers
+C0183,686,1,3024.0,1,1,1,3,Lost Customers
+C0184,379,2,6066.0,1,1,1,3,Lost Customers
+C0185,210,4,6752.0,2,2,1,5,At Risk
+C0186,202,7,145250.0,2,4,4,10,Champions
+C0187,195,5,72730.5,2,3,3,8,Loyal Customers
+C0188,141,2,16820.0,2,1,1,4,At Risk
+C0189,59,5,60958.0,3,3,2,8,Loyal Customers
+C0190,111,3,95052.0,3,2,3,8,Loyal Customers
+C0191,161,5,195743.5,2,3,4,9,Loyal Customers
+C0192,55,4,21796.0,3,2,1,6,Potential Loyalists
+C0193,527,2,2463.0,1,1,1,3,Lost Customers
+C0194,212,3,25350.0,2,2,1,5,At Risk
+C0195,195,2,6013.5,2,1,1,4,At Risk
+C0196,354,2,180475.5,1,1,4,6,Potential Loyalists
+C0197,7,3,46034.5,4,2,2,8,Loyal Customers
+C0198,419,6,178667.0,1,4,4,9,Loyal Customers
+C0199,311,1,3312.0,1,1,1,3,Lost Customers
+C0200,21,7,310987.5,4,4,4,12,Champions
+C0201,538,3,24558.0,1,2,1,4,At Risk
+C0202,2,4,64351.5,4,2,3,9,Loyal Customers
+C0203,64,5,31583.5,3,3,2,8,Loyal Customers
+C0204,310,1,11385.0,1,1,1,3,Lost Customers
+C0205,122,4,180937.5,3,2,4,9,Loyal Customers
+C0206,332,2,39510.0,1,1,2,4,At Risk
+C0207,40,5,54393.0,4,3,2,9,Loyal Customers
+C0208,6,7,102462.0,4,4,3,11,Champions
+C0209,376,3,216560.0,1,2,4,7,Potential Loyalists
+C0210,59,6,80582.5,3,4,3,10,Champions
+C0211,525,1,6691.0,1,1,1,3,Lost Customers
+C0212,1,6,122449.0,4,4,3,11,Champions
+C0213,14,9,220884.0,4,4,4,12,Champions
+C0214,525,2,34738.0,1,1,2,4,At Risk
+C0215,31,5,205721.0,4,3,4,11,Champions
+C0216,78,7,105196.5,3,4,3,10,Champions
+C0217,54,3,137250.0,4,2,4,10,Champions
+C0218,44,6,161660.0,4,4,4,12,Champions
+C0219,417,3,8179.0,1,2,1,4,At Risk
+C0220,130,2,57110.0,3,1,2,6,Potential Loyalists
+C0221,4,3,55202.0,4,2,2,8,Loyal Customers
+C0222,126,6,52294.5,3,4,2,9,Loyal Customers
+C0223,130,4,106692.5,3,2,3,8,Loyal Customers
+C0224,1,2,218702.0,4,1,4,9,Loyal Customers
+C0225,42,3,43678.0,4,2,2,8,Loyal Customers
+C0226,75,4,123739.0,3,2,3,8,Loyal Customers
+C0227,645,1,604.5,1,1,1,3,Lost Customers
+C0228,379,2,168755.0,1,1,4,6,Potential Loyalists
+C0229,26,5,130646.0,4,3,4,11,Champions
+C0230,140,6,64301.5,2,4,3,9,Loyal Customers
+C0231,66,2,8626.5,3,1,1,5,At Risk
+C0232,501,2,4978.5,1,1,1,3,Lost Customers
+C0233,3,7,198490.5,4,4,4,12,Champions
+C0234,19,3,79181.0,4,2,3,9,Loyal Customers
+C0235,1,3,43405.0,4,2,2,8,Loyal Customers
+C0236,53,4,72987.0,4,2,3,9,Loyal Customers
+C0237,311,3,31832.0,1,2,2,5,At Risk
+C0238,143,5,45611.5,2,3,2,7,Potential Loyalists
+C0239,67,10,433840.0,3,4,4,11,Champions
+C0240,512,3,5450.0,1,2,1,4,At Risk
+C0241,453,1,105732.0,1,1,3,5,At Risk
+C0242,83,5,143022.0,3,3,4,10,Champions
+C0243,331,2,34210.0,1,1,2,4,At Risk
+C0244,26,4,153761.0,4,2,4,10,Champions
+C0245,44,2,7563.0,4,1,1,6,Potential Loyalists
+C0246,42,5,26222.0,4,3,1,8,Loyal Customers
+C0247,279,5,20250.5,1,3,1,5,At Risk
+C0248,56,2,10761.0,3,1,1,5,At Risk
+C0249,299,3,145026.5,1,2,4,7,Potential Loyalists
+C0250,54,5,128520.0,4,3,4,11,Champions
+C0251,58,4,116295.0,3,2,3,8,Loyal Customers
+C0252,9,6,69845.0,4,4,3,11,Champions
+C0253,166,4,70239.0,2,2,3,7,Potential Loyalists
+C0254,59,4,48671.5,3,2,2,7,Potential Loyalists
+C0255,221,5,219335.5,2,3,4,9,Loyal Customers
+C0256,100,11,150651.0,3,4,4,11,Champions
+C0257,63,3,46206.5,3,2,2,7,Potential Loyalists
+C0258,120,6,95392.0,3,4,3,10,Champions
+C0259,104,2,37873.5,3,1,2,6,Potential Loyalists
+C0260,268,2,328233.0,1,1,4,6,Potential Loyalists
+C0261,403,2,4454.0,1,1,1,3,Lost Customers
+C0262,408,4,90123.0,1,2,3,6,Potential Loyalists
+C0263,184,3,14223.0,2,2,1,5,At Risk
+C0264,118,2,71915.5,3,1,3,7,Potential Loyalists
+C0265,571,3,27732.0,1,2,2,5,At Risk
+C0266,93,3,88057.0,3,2,3,8,Loyal Customers
+C0267,273,5,84983.0,1,3,3,7,Potential Loyalists
+C0268,318,2,7444.0,1,1,1,3,Lost Customers
+C0269,411,2,20942.0,1,1,1,3,Lost Customers
+C0270,57,3,4330.0,3,2,1,6,Potential Loyalists
+C0271,498,3,87853.5,1,2,3,6,Potential Loyalists
+C0272,19,6,118662.0,4,4,3,11,Champions
+C0273,194,3,20397.0,2,2,1,5,At Risk
+C0274,13,1,7627.0,4,1,1,6,Potential Loyalists
+C0275,57,4,184450.0,3,2,4,9,Loyal Customers
+C0276,25,7,395253.0,4,4,4,12,Champions
+C0277,604,1,18089.0,1,1,1,3,Lost Customers
+C0278,4,5,127545.5,4,3,4,11,Champions
+C0279,204,5,32386.0,2,3,2,7,Potential Loyalists
+C0280,13,5,65565.5,4,3,3,10,Champions
+C0281,18,3,4334.5,4,2,1,7,Potential Loyalists
+C0282,300,5,49073.0,1,3,2,6,Potential Loyalists
+C0283,47,6,197187.0,4,4,4,12,Champions
+C0284,320,4,35217.5,1,2,2,5,At Risk
+C0285,301,2,180861.0,1,1,4,6,Potential Loyalists
+C0286,45,10,256469.0,4,4,4,12,Champions
+C0287,346,3,98415.0,1,2,3,6,Potential Loyalists
+C0288,73,6,120032.0,3,4,3,10,Champions
+C0289,37,5,119384.5,4,3,3,10,Champions
+C0290,18,6,29169.5,4,4,2,10,Champions
+C0291,41,5,184537.5,4,3,4,11,Champions
+C0292,8,7,67272.5,4,4,3,11,Champions
+C0293,48,3,151523.5,4,2,4,10,Champions
+C0294,235,5,11382.0,2,3,1,6,Potential Loyalists
+C0295,39,2,12628.0,4,1,1,6,Potential Loyalists
+C0296,7,7,258063.0,4,4,4,12,Champions
+C0297,293,4,22657.5,1,2,1,4,At Risk
+C0298,46,7,124076.0,4,4,3,11,Champions
+C0299,269,3,58996.0,1,2,2,5,At Risk
+C0300,88,3,79631.5,3,2,3,8,Loyal Customers
+C0301,502,7,241630.5,1,4,4,9,Loyal Customers
+C0302,162,4,24096.5,2,2,1,5,At Risk
+C0303,246,6,30368.0,2,4,2,8,Loyal Customers
+C0304,208,4,189445.0,2,2,4,8,Loyal Customers
+C0305,144,4,31546.0,2,2,2,6,Potential Loyalists
+C0306,34,5,52001.5,4,3,2,9,Loyal Customers
+C0307,130,3,34786.0,3,2,2,7,Potential Loyalists
+C0308,46,2,31452.0,4,1,2,7,Potential Loyalists
+C0309,246,4,113583.0,2,2,3,7,Potential Loyalists
+C0310,356,3,50484.0,1,2,2,5,At Risk
+C0311,504,1,10896.0,1,1,1,3,Lost Customers
+C0312,5,5,37334.0,4,3,2,9,Loyal Customers
+C0313,269,4,19428.0,1,2,1,4,At Risk
+C0314,211,7,193327.5,2,4,4,10,Champions
+C0315,120,7,30791.5,3,4,2,9,Loyal Customers
+C0316,458,2,5464.0,1,1,1,3,Lost Customers
+C0317,129,2,10555.0,3,1,1,5,At Risk
+C0318,109,4,62318.0,3,2,2,7,Potential Loyalists
+C0319,335,2,99864.0,1,1,3,5,At Risk
+C0320,28,3,15443.0,4,2,1,7,Potential Loyalists
+C0321,216,2,66723.0,2,1,3,6,Potential Loyalists
+C0322,292,3,147584.0,1,2,4,7,Potential Loyalists
+C0323,15,7,194636.0,4,4,4,12,Champions
+C0324,28,4,140190.0,4,2,4,10,Champions
+C0325,25,3,23433.0,4,2,1,7,Potential Loyalists
+C0326,72,9,306905.5,3,4,4,11,Champions
+C0327,341,1,20559.0,1,1,1,3,Lost Customers
+C0328,4,9,90431.0,4,4,3,11,Champions
+C0329,282,2,6612.5,1,1,1,3,Lost Customers
+C0330,118,6,32418.0,3,4,2,9,Loyal Customers
+C0331,151,6,259331.0,2,4,4,10,Champions
+C0332,478,2,55059.0,1,1,2,4,At Risk
+C0333,36,7,142821.0,4,4,4,12,Champions
+C0334,119,4,75566.0,3,2,3,8,Loyal Customers
+C0335,33,9,220368.0,4,4,4,12,Champions
+C0336,95,5,167625.0,3,3,4,10,Champions
+C0337,19,2,21564.0,4,1,1,6,Potential Loyalists
+C0338,89,5,37956.0,3,3,2,8,Loyal Customers
+C0339,99,3,22213.5,3,2,1,6,Potential Loyalists
+C0340,533,2,42500.0,1,1,2,4,At Risk
+C0341,130,3,55823.0,3,2,2,7,Potential Loyalists
+C0342,136,1,46000.0,2,1,2,5,At Risk
+C0343,88,3,19879.0,3,2,1,6,Potential Loyalists
+C0344,16,4,26594.0,4,2,1,7,Potential Loyalists
+C0345,101,3,183193.0,3,2,4,9,Loyal Customers
+C0346,91,5,31302.0,3,3,2,8,Loyal Customers
+C0347,178,3,16180.0,2,2,1,5,At Risk
+C0348,653,2,24444.0,1,1,1,3,Lost Customers
+C0349,198,7,80431.0,2,4,3,9,Loyal Customers
+C0350,287,2,46935.0,1,1,2,4,At Risk
+C0351,400,4,44511.0,1,2,2,5,At Risk
+C0352,284,2,9086.0,1,1,1,3,Lost Customers
+C0353,28,5,28232.0,4,3,2,9,Loyal Customers
+C0354,676,1,91620.0,1,1,3,5,At Risk
+C0355,116,3,33429.0,3,2,2,7,Potential Loyalists
+C0356,33,7,88725.0,4,4,3,11,Champions
+C0357,497,3,66037.0,1,2,3,6,Potential Loyalists
+C0358,294,1,75834.0,1,1,3,5,At Risk
+C0359,110,4,210243.0,3,2,4,9,Loyal Customers
+C0360,256,4,42957.0,1,2,2,5,At Risk
+C0361,217,2,28884.0,2,1,2,5,At Risk
+C0362,80,3,15336.5,3,2,1,6,Potential Loyalists
+C0363,41,11,567127.5,4,4,4,12,Champions
+C0364,301,2,10132.0,1,1,1,3,Lost Customers
+C0365,33,5,52819.0,4,3,2,9,Loyal Customers
+C0366,73,4,188930.0,3,2,4,9,Loyal Customers
+C0367,216,4,156778.0,2,2,4,8,Loyal Customers
+C0368,33,5,98050.0,4,3,3,10,Champions
+C0369,93,6,106905.0,3,4,3,10,Champions
+C0370,117,5,56588.5,3,3,2,8,Loyal Customers
+C0371,22,5,181227.0,4,3,4,11,Champions
+C0372,611,1,1938.0,1,1,1,3,Lost Customers
+C0373,310,5,97999.0,1,3,3,7,Potential Loyalists
+C0374,325,2,37737.0,1,1,2,4,At Risk
+C0375,78,5,114429.5,3,3,3,9,Loyal Customers
+C0376,203,2,33121.5,2,1,2,5,At Risk
+C0377,104,2,6735.0,3,1,1,5,At Risk
+C0378,102,3,174266.0,3,2,4,9,Loyal Customers
+C0379,66,4,14106.0,3,2,1,6,Potential Loyalists
+C0380,220,5,47435.0,2,3,2,7,Potential Loyalists
+C0381,695,2,2628.5,1,1,1,3,Lost Customers
+C0382,120,4,110868.0,3,2,3,8,Loyal Customers
+C0383,43,4,20844.0,4,2,1,7,Potential Loyalists
+C0384,15,8,257418.0,4,4,4,12,Champions
+C0385,66,2,18013.0,3,1,1,5,At Risk
+C0386,116,3,31535.0,3,2,2,7,Potential Loyalists
+C0387,32,7,296180.0,4,4,4,12,Champions
+C0388,188,3,45661.0,2,2,2,6,Potential Loyalists
+C0389,540,3,176757.0,1,2,4,7,Potential Loyalists
+C0390,155,4,137523.5,2,2,4,8,Loyal Customers
+C0391,18,5,102002.5,4,3,3,10,Champions
+C0392,131,4,23682.0,2,2,1,5,At Risk
+C0393,180,2,34978.5,2,1,2,5,At Risk
+C0394,410,3,28627.0,1,2,2,5,At Risk
+C0395,65,8,329873.0,3,4,4,11,Champions
+C0396,410,1,4660.0,1,1,1,3,Lost Customers
+C0397,127,3,181566.0,3,2,4,9,Loyal Customers
+C0398,206,4,157360.5,2,2,4,8,Loyal Customers
+C0399,55,5,267951.0,3,3,4,10,Champions
+C0400,25,5,38603.0,4,3,2,9,Loyal Customers
+C0401,12,5,219079.0,4,3,4,11,Champions
+C0402,236,6,93620.0,2,4,3,9,Loyal Customers
+C0403,308,8,191725.0,1,4,4,9,Loyal Customers
+C0404,204,3,97694.0,2,2,3,7,Potential Loyalists
+C0405,321,2,30282.0,1,1,2,4,At Risk
+C0406,163,6,96277.0,2,4,3,9,Loyal Customers
+C0407,225,3,15596.0,2,2,1,5,At Risk
+C0408,25,5,38048.5,4,3,2,9,Loyal Customers
+C0409,645,3,52811.5,1,2,2,5,At Risk
+C0410,394,2,32506.5,1,1,2,4,At Risk
+C0411,127,5,53128.0,3,3,2,8,Loyal Customers
+C0412,99,3,38919.5,3,2,2,7,Potential Loyalists
+C0413,137,3,33059.0,2,2,2,6,Potential Loyalists
+C0414,380,4,178410.0,1,2,4,7,Potential Loyalists
+C0415,75,5,152654.0,3,3,4,10,Champions
+C0416,34,7,43932.0,4,4,2,10,Champions
+C0417,91,6,250096.0,3,4,4,11,Champions
+C0418,41,2,12208.5,4,1,1,6,Potential Loyalists
+C0419,319,5,52756.5,1,3,2,6,Potential Loyalists
+C0420,184,4,44670.0,2,2,2,6,Potential Loyalists
+C0421,20,7,212172.5,4,4,4,12,Champions
+C0422,91,4,77001.0,3,2,3,8,Loyal Customers
+C0423,55,5,120929.0,3,3,3,9,Loyal Customers
+C0424,24,5,124579.5,4,3,3,10,Champions
+C0426,76,5,11590.5,3,3,1,7,Potential Loyalists
+C0427,22,1,6320.0,4,1,1,6,Potential Loyalists
+C0428,367,5,27108.5,1,3,2,6,Potential Loyalists
+C0429,165,9,82428.5,2,4,3,9,Loyal Customers
+C0430,194,5,219321.0,2,3,4,9,Loyal Customers
+C0431,437,5,66726.0,1,3,3,7,Potential Loyalists
+C0432,232,2,165525.0,2,1,4,7,Potential Loyalists
+C0433,295,3,4265.0,1,2,1,4,At Risk
+C0434,96,5,116110.0,3,3,3,9,Loyal Customers
+C0435,224,3,34950.0,2,2,2,6,Potential Loyalists
+C0436,76,4,23224.0,3,2,1,6,Potential Loyalists
+C0437,48,7,83430.0,4,4,3,11,Champions
+C0438,36,4,91645.0,4,3,3,10,Champions
+C0439,170,4,101340.0,2,3,3,8,Loyal Customers
+C0440,121,6,330034.0,3,4,4,11,Champions
+C0441,125,5,223014.0,3,3,4,10,Champions
+C0442,123,3,8025.5,3,2,1,6,Potential Loyalists
+C0443,126,2,30195.0,3,1,2,6,Potential Loyalists
+C0444,205,6,126744.5,2,4,4,10,Champions
+C0445,65,7,85984.0,3,4,3,10,Champions
+C0446,509,3,21688.0,1,2,1,4,At Risk
+C0447,105,5,103228.0,3,3,3,9,Loyal Customers
+C0448,59,2,13536.0,3,1,1,5,At Risk
+C0449,159,5,25437.5,2,3,1,6,Potential Loyalists
+C0450,307,5,191126.0,1,3,4,8,Loyal Customers
+C0451,123,3,30276.0,3,2,2,7,Potential Loyalists
+C0452,198,3,75100.0,2,2,3,7,Potential Loyalists
+C0453,17,6,216917.0,4,4,4,12,Champions
+C0454,33,4,18955.0,4,3,1,8,Loyal Customers
+C0455,479,2,14045.0,1,1,1,3,Lost Customers
+C0456,198,2,4760.5,2,1,1,4,At Risk
+C0457,52,3,43012.0,4,2,2,8,Loyal Customers
+C0458,51,7,389380.0,4,4,4,12,Champions
+C0459,36,4,72539.0,4,3,3,10,Champions
+C0460,20,7,73622.0,4,4,3,11,Champions
+C0461,160,2,28986.0,2,1,2,5,At Risk
+C0462,106,1,15486.0,3,1,1,5,At Risk
+C0463,40,7,236706.0,4,4,4,12,Champions
+C0464,234,2,44250.0,2,1,2,5,At Risk
+C0465,127,3,4593.0,3,2,1,6,Potential Loyalists
+C0466,126,5,12608.0,3,3,1,7,Potential Loyalists
+C0467,147,3,28098.0,2,2,2,6,Potential Loyalists
+C0468,73,10,118175.5,3,4,3,10,Champions
+C0469,227,3,176625.0,2,2,4,8,Loyal Customers
+C0470,359,6,66720.0,1,4,3,8,Loyal Customers
+C0471,232,2,170894.0,2,1,4,7,Potential Loyalists
+C0472,132,6,87779.5,2,4,3,9,Loyal Customers
+C0473,356,3,39538.0,1,2,2,5,At Risk
+C0474,47,5,46194.0,4,3,2,9,Loyal Customers
+C0475,254,2,43096.5,1,1,2,4,At Risk
+C0476,148,3,43986.0,2,2,2,6,Potential Loyalists
+C0477,61,6,29859.0,3,4,2,9,Loyal Customers
+C0478,134,1,7598.0,2,1,1,4,At Risk
+C0479,289,5,287729.5,1,3,4,8,Loyal Customers
+C0480,38,6,175704.0,4,4,4,12,Champions
+C0481,129,4,103106.0,3,3,3,9,Loyal Customers
+C0482,308,2,23016.0,1,1,1,3,Lost Customers
+C0483,165,2,16813.0,2,1,1,4,At Risk
+C0484,314,6,57996.0,1,4,2,7,Potential Loyalists
+C0485,189,3,22011.0,2,2,1,5,At Risk
+C0486,413,3,24525.5,1,2,1,4,At Risk
+C0487,114,3,44917.5,3,2,2,7,Potential Loyalists
+C0488,146,4,126062.0,2,3,4,9,Loyal Customers
+C0489,48,8,239739.0,4,4,4,12,Champions
+C0490,74,4,76352.0,3,3,3,9,Loyal Customers
+C0491,184,3,122125.0,2,2,3,7,Potential Loyalists
+C0492,217,3,91769.0,2,2,3,7,Potential Loyalists
+C0493,126,7,89723.5,3,4,3,10,Champions
+C0494,295,5,104880.0,1,3,3,7,Potential Loyalists
+C0496,528,2,10746.0,1,1,1,3,Lost Customers
+C0497,249,6,56019.0,2,4,2,8,Loyal Customers
+C0498,163,4,101225.0,2,3,3,8,Loyal Customers
+C0499,228,3,12960.0,2,2,1,5,At Risk
+C0500,192,6,175912.5,2,4,4,10,Champions
+C0501,68,4,28668.0,3,3,2,8,Loyal Customers
+C0502,27,5,42478.5,4,3,2,9,Loyal Customers
+C0503,5,8,250380.0,4,4,4,12,Champions
+C0504,29,5,87139.0,4,3,3,10,Champions
+C0505,58,4,51168.0,3,3,2,8,Loyal Customers
+C0506,488,3,82792.5,1,2,3,6,Potential Loyalists
+C0507,25,4,26515.5,4,3,1,8,Loyal Customers
+C0508,46,6,115673.0,4,4,3,11,Champions
+C0509,21,4,67090.0,4,3,3,10,Champions
+C0510,289,5,414023.5,1,3,4,8,Loyal Customers
+C0511,38,6,75208.5,4,4,3,11,Champions
+C0512,35,3,156209.5,4,2,4,10,Champions
+C0513,11,7,186019.5,4,4,4,12,Champions
+C0514,145,8,122252.5,2,4,3,9,Loyal Customers
+C0515,37,5,146196.0,4,3,4,11,Champions
+C0516,206,6,143022.5,2,4,4,10,Champions
+C0517,349,2,8040.5,1,1,1,3,Lost Customers
+C0518,134,4,184788.0,2,3,4,9,Loyal Customers
+C0519,105,6,213422.0,3,4,4,11,Champions
+C0520,226,3,147775.5,2,2,4,8,Loyal Customers
+C0521,31,5,36935.0,4,3,2,9,Loyal Customers
+C0522,181,3,15744.0,2,2,1,5,At Risk
+C0523,48,3,19050.0,4,2,1,7,Potential Loyalists
+C0524,53,5,38101.5,4,3,2,9,Loyal Customers
+C0525,251,5,84715.0,2,3,3,8,Loyal Customers
+C0526,46,4,54511.0,4,3,2,9,Loyal Customers
+C0527,386,1,13191.0,1,1,1,3,Lost Customers
+C0528,7,5,288135.0,4,3,4,11,Champions
+C0529,212,4,199612.5,2,3,4,9,Loyal Customers
+C0530,299,5,57609.0,1,3,2,6,Potential Loyalists
+C0531,580,2,34315.0,1,1,2,4,At Risk
+C0533,71,4,205750.0,3,3,4,10,Champions
+C0534,37,6,49183.0,4,4,2,10,Champions
+C0535,41,4,133151.0,4,3,4,11,Champions
+C0536,102,2,20586.5,3,1,1,5,At Risk
+C0537,22,5,242662.0,4,3,4,11,Champions
+C0538,240,3,112203.5,2,2,3,7,Potential Loyalists
+C0539,534,5,20598.0,1,3,1,5,At Risk
+C0540,21,4,63226.0,4,3,2,9,Loyal Customers
+C0542,39,5,68124.0,4,3,3,10,Champions
+C0543,219,3,52552.0,2,2,2,6,Potential Loyalists
+C0544,66,4,58529.0,3,3,2,8,Loyal Customers
+C0545,326,2,16170.0,1,1,1,3,Lost Customers
+C0546,603,1,7585.0,1,1,1,3,Lost Customers
+C0547,227,6,50429.0,2,4,2,8,Loyal Customers
+C0548,216,4,43436.0,2,3,2,7,Potential Loyalists
+C0549,15,6,70485.0,4,4,3,11,Champions
+C0550,136,5,72789.0,2,3,3,8,Loyal Customers
+C0551,33,5,53155.0,4,3,2,9,Loyal Customers
+C0552,67,3,182424.0,3,2,4,9,Loyal Customers
+C0553,104,2,21984.0,3,1,1,5,At Risk
+C0554,423,1,24145.0,1,1,1,3,Lost Customers
+C0555,51,7,106601.0,4,4,3,11,Champions
+C0556,211,4,18106.5,2,3,1,6,Potential Loyalists
+C0558,402,4,117147.0,1,3,3,7,Potential Loyalists
+C0559,80,4,56066.0,3,3,2,8,Loyal Customers
+C0560,168,4,205067.5,2,3,4,9,Loyal Customers
+C0561,210,3,179151.0,2,2,4,8,Loyal Customers
+C0562,155,3,47603.0,2,2,2,6,Potential Loyalists
+C0563,246,2,4644.0,2,1,1,4,At Risk
+C0564,255,3,7976.5,1,2,1,4,At Risk
+C0565,223,5,169425.0,2,3,4,9,Loyal Customers
+C0566,11,6,193628.5,4,4,4,12,Champions
+C0567,58,6,125723.0,3,4,4,11,Champions
+C0568,35,4,64696.0,4,3,3,10,Champions
+C0570,293,1,24461.0,1,1,1,3,Lost Customers
+C0571,485,1,108940.0,1,1,3,5,At Risk
+C0572,237,3,91740.0,2,2,3,7,Potential Loyalists
+C0573,37,4,23364.0,4,3,1,8,Loyal Customers
+C0574,166,2,5137.5,2,1,1,4,At Risk
+C0575,612,1,4548.0,1,1,1,3,Lost Customers
+C0576,289,4,23682.0,1,3,1,5,At Risk
+C0577,190,3,60853.0,2,2,2,6,Potential Loyalists
+C0578,18,5,265042.0,4,3,4,11,Champions
+C0579,32,4,330878.0,4,3,4,11,Champions
+C0580,257,3,34200.0,1,2,2,5,At Risk
+C0581,182,2,16884.0,2,1,1,4,At Risk
+C0582,48,3,8632.0,4,2,1,7,Potential Loyalists
+C0583,262,3,28548.0,1,2,2,5,At Risk
+C0584,91,6,260845.0,3,4,4,11,Champions
+C0585,109,5,64685.0,3,3,3,9,Loyal Customers
+C0586,119,5,93099.0,3,3,3,9,Loyal Customers
+C0587,127,7,134950.5,3,4,4,11,Champions
+C0588,76,6,71241.0,3,4,3,10,Champions
+C0589,93,6,109339.0,3,4,3,10,Champions
+C0590,20,4,51846.0,4,3,2,9,Loyal Customers
+C0591,58,4,10158.5,3,3,1,7,Potential Loyalists
+C0592,212,2,7767.0,2,1,1,4,At Risk
+C0593,549,1,9408.0,1,1,1,3,Lost Customers
+C0594,2,7,244876.0,4,4,4,12,Champions
+C0595,167,5,30512.5,2,3,2,7,Potential Loyalists
+C0596,23,5,234149.0,4,3,4,11,Champions
+C0597,476,2,7325.5,1,1,1,3,Lost Customers
+C0598,213,3,21685.0,2,2,1,5,At Risk
+C0599,27,5,32301.0,4,3,2,9,Loyal Customers
+C0600,235,3,52052.0,2,2,2,6,Potential Loyalists
+C0601,135,6,177002.0,2,4,4,10,Champions
+C0602,8,5,28518.5,4,3,2,9,Loyal Customers
+C0603,464,1,45392.5,1,1,2,4,At Risk
+C0604,163,5,175039.0,2,3,4,9,Loyal Customers
+C0605,281,4,96231.0,1,3,3,7,Potential Loyalists
+C0606,87,4,58420.0,3,3,2,8,Loyal Customers
+C0607,133,7,230110.0,2,4,4,10,Champions
+C0608,258,4,181162.0,1,3,4,8,Loyal Customers
+C0609,40,6,114231.5,4,4,3,11,Champions
+C0610,32,6,72915.5,4,4,3,11,Champions
+C0611,546,3,144638.0,1,2,4,7,Potential Loyalists
+C0612,196,5,176432.5,2,3,4,9,Loyal Customers
+C0613,406,2,29497.0,1,1,2,4,At Risk
+C0614,81,5,256615.0,3,3,4,10,Champions
+C0615,223,3,26686.0,2,2,1,5,At Risk
+C0616,147,4,18754.0,2,3,1,6,Potential Loyalists
+C0617,96,10,200432.0,3,4,4,11,Champions
+C0618,33,7,140692.0,4,4,4,12,Champions
+C0619,224,7,144461.0,2,4,4,10,Champions
+C0620,7,6,140901.0,4,4,4,12,Champions
+C0621,43,4,122783.0,4,3,3,10,Champions
+C0622,144,7,121149.0,2,4,3,9,Loyal Customers
+C0624,55,2,83215.0,3,1,3,7,Potential Loyalists
+C0625,288,1,95282.0,1,1,3,5,At Risk
+C0626,191,4,33601.0,2,3,2,7,Potential Loyalists
+C0628,10,5,146514.0,4,3,4,11,Champions
+C0629,94,4,41011.5,3,3,2,8,Loyal Customers
+C0630,499,1,4644.0,1,1,1,3,Lost Customers
+C0631,33,6,193202.5,4,4,4,12,Champions
+C0632,76,5,89886.0,3,3,3,9,Loyal Customers
+C0633,59,4,46696.5,3,3,2,8,Loyal Customers
+C0634,89,4,209034.0,3,3,4,10,Champions
+C0635,35,3,24582.5,4,2,1,7,Potential Loyalists
+C0636,275,5,105838.0,1,3,3,7,Potential Loyalists
+C0637,378,2,167899.0,1,1,4,6,Potential Loyalists
+C0638,314,4,26598.0,1,3,1,5,At Risk
+C0639,13,6,15327.0,4,4,1,9,Loyal Customers
+C0640,114,5,106218.5,3,3,3,9,Loyal Customers
+C0641,248,3,205380.0,2,2,4,8,Loyal Customers
+C0642,23,6,214902.5,4,4,4,12,Champions
+C0643,276,2,7506.0,1,1,1,3,Lost Customers
+C0644,54,6,82855.0,4,4,3,11,Champions
+C0645,352,3,70054.0,1,2,3,6,Potential Loyalists
+C0646,157,3,110376.0,2,2,3,7,Potential Loyalists
+C0647,79,7,185040.0,3,4,4,11,Champions
+C0648,104,5,66092.0,3,3,3,9,Loyal Customers
+C0649,378,3,62976.0,1,2,2,5,At Risk
+C0650,214,4,16481.0,2,3,1,6,Potential Loyalists
+C0651,80,4,138396.5,3,3,4,10,Champions
+C0652,266,7,125639.0,1,4,4,9,Loyal Customers
+C0653,204,5,92930.0,2,3,3,8,Loyal Customers
+C0654,377,3,88474.0,1,2,3,6,Potential Loyalists
+C0655,94,4,52498.0,3,3,2,8,Loyal Customers
+C0656,116,5,72013.0,3,3,3,9,Loyal Customers
+C0657,115,5,174838.0,3,3,4,10,Champions
+C0658,86,6,91857.0,3,4,3,10,Champions
+C0659,620,1,6300.0,1,1,1,3,Lost Customers
+C0660,413,3,19444.0,1,2,1,4,At Risk
+C0661,75,5,178294.5,3,3,4,10,Champions
+C0662,119,3,146748.0,3,2,4,9,Loyal Customers
+C0663,52,1,9652.0,4,1,1,6,Potential Loyalists
+C0664,28,5,55920.0,4,3,2,9,Loyal Customers
+C0665,562,2,37005.0,1,1,2,4,At Risk
+C0666,19,6,77651.0,4,4,3,11,Champions
+C0667,40,2,4785.0,4,1,1,6,Potential Loyalists
+C0668,74,7,169869.0,3,4,4,11,Champions
+C0669,294,2,24645.5,1,1,1,3,Lost Customers
+C0670,45,2,20691.0,4,1,1,6,Potential Loyalists
+C0671,29,4,33168.5,4,3,2,9,Loyal Customers
+C0672,4,7,278334.0,4,4,4,12,Champions
+C0673,201,2,92796.0,2,1,3,6,Potential Loyalists
+C0674,609,1,3735.0,1,1,1,3,Lost Customers
+C0675,140,3,32883.0,2,2,2,6,Potential Loyalists
+C0676,13,7,225424.0,4,4,4,12,Champions
+C0677,111,9,222942.0,3,4,4,11,Champions
+C0678,7,6,83145.0,4,4,3,11,Champions
+C0679,89,3,74031.0,3,2,3,8,Loyal Customers
+C0680,120,4,34103.0,3,3,2,8,Loyal Customers
+C0681,225,4,67729.5,2,3,3,8,Loyal Customers
+C0682,166,3,100008.0,2,2,3,7,Potential Loyalists
+C0683,358,2,1792.0,1,1,1,3,Lost Customers
+C0684,205,6,48901.0,2,4,2,8,Loyal Customers
+C0685,138,10,204067.0,2,4,4,10,Champions
+C0686,27,4,44904.0,4,3,2,9,Loyal Customers
+C0687,203,4,121142.0,2,3,3,8,Loyal Customers
+C0688,496,4,29470.0,1,3,2,6,Potential Loyalists
+C0689,129,4,68310.0,3,3,3,9,Loyal Customers
+C0690,14,3,43069.0,4,2,2,8,Loyal Customers
+C0691,135,6,85676.5,2,4,3,9,Loyal Customers
+C0692,309,2,23314.0,1,1,1,3,Lost Customers
+C0693,37,2,29616.0,4,1,2,7,Potential Loyalists
+C0694,327,3,17043.0,1,2,1,4,At Risk
+C0695,311,5,40288.5,1,3,2,6,Potential Loyalists
+C0696,36,6,106787.0,4,4,3,11,Champions
+C0697,5,6,128648.5,4,4,4,12,Champions
+C0698,536,4,34304.0,1,3,2,6,Potential Loyalists
+C0699,55,9,114670.0,3,4,3,10,Champions
+C0700,29,4,98541.0,4,3,3,10,Champions
+C0701,98,3,69506.0,3,2,3,8,Loyal Customers
+C0702,265,6,167028.0,1,4,4,9,Loyal Customers
+C0703,29,6,113370.0,4,4,3,11,Champions
+C0704,93,3,5541.5,3,2,1,6,Potential Loyalists
+C0705,161,6,87682.5,2,4,3,9,Loyal Customers
+C0706,15,4,77562.0,4,3,3,10,Champions
+C0707,164,3,178707.0,2,2,4,8,Loyal Customers
+C0708,335,2,125145.5,1,1,4,6,Potential Loyalists
+C0709,315,1,1320.0,1,1,1,3,Lost Customers
+C0710,55,4,6757.5,3,3,1,7,Potential Loyalists
+C0711,242,3,136208.0,2,2,4,8,Loyal Customers
+C0712,302,3,14353.5,1,2,1,4,At Risk
+C0713,11,8,211774.5,4,4,4,12,Champions
+C0714,129,4,93642.0,3,3,3,9,Loyal Customers
+C0715,41,5,27612.5,4,3,2,9,Loyal Customers
+C0716,281,2,29680.5,1,1,2,4,At Risk
+C0717,227,6,60102.5,2,4,2,8,Loyal Customers
+C0718,91,4,72377.5,3,3,3,9,Loyal Customers
+C0719,660,1,43832.5,1,1,2,4,At Risk
+C0720,79,8,84358.0,3,4,3,10,Champions
+C0721,152,3,221030.5,2,2,4,8,Loyal Customers
+C0722,390,5,183422.0,1,3,4,8,Loyal Customers
+C0723,247,1,12450.0,2,1,1,4,At Risk
+C0724,416,1,23388.0,1,1,1,3,Lost Customers
+C0725,230,1,150504.0,2,1,4,7,Potential Loyalists
+C0726,212,2,23388.0,2,1,1,4,At Risk
+C0727,231,6,245583.0,2,4,4,10,Champions
+C0728,188,3,17321.0,2,2,1,5,At Risk
+C0729,93,5,82257.0,3,3,3,9,Loyal Customers
+C0730,94,8,108129.0,3,4,3,10,Champions
+C0731,146,3,150308.0,2,2,4,8,Loyal Customers
+C0732,50,4,35814.0,4,3,2,9,Loyal Customers
+C0733,246,6,105448.0,2,4,3,9,Loyal Customers
+C0734,109,10,144573.5,3,4,4,11,Champions
+C0735,4,4,35707.0,4,3,2,9,Loyal Customers
+C0736,301,3,24525.0,1,2,1,4,At Risk
+C0737,424,1,3104.0,1,1,1,3,Lost Customers
+C0738,124,1,2640.0,3,1,1,5,At Risk
+C0739,296,4,114219.5,1,3,3,7,Potential Loyalists
+C0740,598,2,8256.0,1,1,1,3,Lost Customers
+C0741,20,2,2748.0,4,1,1,6,Potential Loyalists
+C0742,376,3,68819.0,1,2,3,6,Potential Loyalists
+C0743,180,5,27928.0,2,3,2,7,Potential Loyalists
+C0744,14,7,133483.0,4,4,4,12,Champions
+C0745,655,2,16650.0,1,1,1,3,Lost Customers
+C0746,507,3,76360.0,1,2,3,6,Potential Loyalists
+C0747,173,4,6201.0,2,3,1,6,Potential Loyalists
+C0748,170,3,10832.0,2,2,1,5,At Risk
+C0749,391,4,51932.0,1,3,2,6,Potential Loyalists
+C0750,229,3,41265.0,2,2,2,6,Potential Loyalists
+C0751,16,5,36195.5,4,3,2,9,Loyal Customers
+C0752,281,4,41755.0,1,3,2,6,Potential Loyalists
+C0753,485,4,27256.0,1,3,2,6,Potential Loyalists
+C0754,82,6,257902.5,3,4,4,11,Champions
+C0755,131,5,44115.0,2,3,2,7,Potential Loyalists
+C0756,240,2,20167.5,2,1,1,4,At Risk
+C0757,211,6,261907.0,2,4,4,10,Champions
+C0758,53,7,295611.0,4,4,4,12,Champions
+C0759,433,2,18441.0,1,1,1,3,Lost Customers
+C0760,165,4,63032.0,2,3,2,7,Potential Loyalists
+C0761,139,3,68474.0,2,2,3,7,Potential Loyalists
+C0762,14,6,32890.0,4,4,2,10,Champions
+C0763,484,3,64692.0,1,2,3,6,Potential Loyalists
+C0764,229,4,296892.0,2,3,4,9,Loyal Customers
+C0765,13,1,2400.0,4,1,1,6,Potential Loyalists
+C0766,453,4,95012.0,1,3,3,7,Potential Loyalists
+C0767,3,4,31295.0,4,3,2,9,Loyal Customers
+C0768,174,5,43824.5,2,3,2,7,Potential Loyalists
+C0769,138,3,48347.0,2,2,2,6,Potential Loyalists
+C0770,11,7,94175.0,4,4,3,11,Champions
+C0771,415,2,3320.0,1,1,1,3,Lost Customers
+C0772,427,4,46489.0,1,3,2,6,Potential Loyalists
+C0773,372,4,159015.0,1,3,4,8,Loyal Customers
+C0774,106,6,112239.5,3,4,3,10,Champions
+C0775,149,3,5361.0,2,2,1,5,At Risk
+C0776,7,3,17124.0,4,2,1,7,Potential Loyalists
+C0777,244,4,111865.0,2,3,3,8,Loyal Customers
+C0778,124,4,34231.0,3,3,2,8,Loyal Customers
+C0779,618,2,29196.0,1,1,2,4,At Risk
+C0780,266,4,206535.5,1,3,4,8,Loyal Customers
+C0781,57,7,163975.0,3,4,4,11,Champions
+C0782,315,3,10038.0,1,2,1,4,At Risk
+C0783,95,2,10543.0,3,1,1,5,At Risk
+C0784,124,6,124595.5,3,4,4,11,Champions
+C0785,418,1,3008.0,1,1,1,3,Lost Customers
+C0786,31,5,150570.5,4,3,4,11,Champions
+C0787,727,1,11189.0,1,1,1,3,Lost Customers
+C0788,466,1,141934.0,1,1,4,6,Potential Loyalists
+C0789,139,3,38990.0,2,2,2,6,Potential Loyalists
+C0790,28,5,31898.5,4,3,2,9,Loyal Customers
+C0791,158,3,120188.5,2,2,3,7,Potential Loyalists
+C0792,346,7,44385.5,1,4,2,7,Potential Loyalists
+C0793,218,4,23969.0,2,3,1,6,Potential Loyalists
+C0794,157,6,98075.0,2,4,3,9,Loyal Customers
+C0795,331,5,208547.0,1,4,4,9,Loyal Customers
+C0796,110,4,194221.5,3,3,4,10,Champions
+C0797,150,2,22785.5,2,1,1,4,At Risk
+C0798,21,7,199252.0,4,4,4,12,Champions
+C0799,30,6,335387.5,4,4,4,12,Champions
+C0800,247,2,23755.0,2,1,1,4,At Risk
+C0801,122,4,17531.0,3,3,1,7,Potential Loyalists
+C0802,535,3,102267.5,1,2,3,6,Potential Loyalists
+C0803,61,6,64231.0,3,4,3,10,Champions
+C0804,11,6,80037.0,4,4,3,11,Champions
+C0805,132,3,40041.0,2,2,2,6,Potential Loyalists
+C0806,1,4,71398.0,4,3,3,10,Champions
+C0807,86,3,47933.0,3,2,2,7,Potential Loyalists
+C0808,3,5,31125.0,4,4,2,10,Champions
+C0809,98,2,18760.5,3,1,1,5,At Risk
+C0810,123,5,102766.0,3,4,3,10,Champions
+C0811,208,4,56403.0,2,3,2,7,Potential Loyalists
+C0812,338,2,12740.0,1,1,1,3,Lost Customers
+C0813,122,3,38099.0,3,2,2,7,Potential Loyalists
+C0814,6,2,32305.5,4,1,2,7,Potential Loyalists
+C0815,109,3,14538.5,3,2,1,6,Potential Loyalists
+C0816,530,1,2655.0,1,1,1,3,Lost Customers
+C0817,594,1,6372.0,1,1,1,3,Lost Customers
+C0818,113,4,138093.0,3,3,4,10,Champions
+C0819,78,9,169056.5,3,4,4,11,Champions
+C0820,42,4,78511.0,4,3,3,10,Champions
+C0821,250,2,24393.0,2,1,1,4,At Risk
+C0822,207,3,21358.0,2,2,1,5,At Risk
+C0823,113,3,126124.0,3,2,4,9,Loyal Customers
+C0824,107,6,193379.5,3,4,4,11,Champions
+C0825,169,6,132382.5,2,4,4,10,Champions
+C0826,342,2,89704.5,1,1,3,5,At Risk
+C0827,26,7,120347.0,4,4,3,11,Champions
+C0828,287,5,120075.0,1,4,3,8,Loyal Customers
+C0829,42,4,54420.0,4,3,2,9,Loyal Customers
+C0830,57,6,239948.0,3,4,4,11,Champions
+C0831,29,5,42604.0,4,4,2,10,Champions
+C0832,411,3,151837.0,1,2,4,7,Potential Loyalists
+C0833,14,3,184577.0,4,2,4,10,Champions
+C0834,155,4,271680.0,2,3,4,9,Loyal Customers
+C0835,145,2,28632.0,2,1,2,5,At Risk
+C0836,10,5,74534.0,4,4,3,11,Champions
+C0837,235,4,126916.5,2,3,4,9,Loyal Customers
+C0838,291,6,65013.5,1,4,3,8,Loyal Customers
+C0839,720,1,3024.0,1,1,1,3,Lost Customers
+C0840,413,2,65448.5,1,1,3,5,At Risk
+C0841,78,2,12815.0,3,1,1,5,At Risk
+C0842,138,4,106082.0,2,3,3,8,Loyal Customers
+C0843,343,3,53758.0,1,2,2,5,At Risk
+C0845,218,4,56456.0,2,3,2,7,Potential Loyalists
+C0846,155,7,95531.5,2,4,3,9,Loyal Customers
+C0847,76,2,36582.0,3,1,2,6,Potential Loyalists
+C0848,128,3,37634.0,3,2,2,7,Potential Loyalists
+C0849,4,5,179814.0,4,4,4,12,Champions
+C0850,370,1,6300.0,1,1,1,3,Lost Customers
+C0851,169,3,47889.0,2,2,2,6,Potential Loyalists
+C0852,22,4,14590.5,4,3,1,8,Loyal Customers
+C0853,153,2,37398.0,2,1,2,5,At Risk
+C0854,259,6,54737.5,1,4,2,7,Potential Loyalists
+C0855,357,3,110021.0,1,2,3,6,Potential Loyalists
+C0856,31,2,8510.0,4,1,1,6,Potential Loyalists
+C0857,81,5,208340.0,3,4,4,11,Champions
+C0858,170,4,33775.5,2,3,2,7,Potential Loyalists
+C0859,5,3,27549.0,4,2,2,8,Loyal Customers
+C0860,59,6,126141.5,3,4,4,11,Champions
+C0861,517,3,32693.5,1,2,2,5,At Risk
+C0862,158,5,88967.5,2,4,3,9,Loyal Customers
+C0863,125,4,33121.0,3,3,2,8,Loyal Customers
+C0864,79,8,128653.0,3,4,4,11,Champions
+C0865,122,2,165672.0,3,1,4,8,Loyal Customers
+C0866,1,3,18943.5,4,2,1,7,Potential Loyalists
+C0867,597,2,78227.5,1,1,3,5,At Risk
+C0868,123,6,137615.5,3,4,4,11,Champions
+C0869,238,2,28353.0,2,1,2,5,At Risk
+C0870,573,2,21550.0,1,1,1,3,Lost Customers
+C0871,19,3,64032.0,4,2,2,8,Loyal Customers
+C0872,82,4,165901.0,3,3,4,10,Champions
+C0873,333,8,130192.0,1,4,4,9,Loyal Customers
+C0874,125,5,48904.0,3,4,2,9,Loyal Customers
+C0875,221,3,12233.0,2,2,1,5,At Risk
+C0876,51,4,149414.0,4,3,4,11,Champions
+C0877,63,4,77984.0,3,3,3,9,Loyal Customers
+C0878,15,6,260902.0,4,4,4,12,Champions
+C0879,627,1,52602.0,1,1,2,4,At Risk
+C0880,57,5,149503.5,3,4,4,11,Champions
+C0881,58,4,175457.0,3,3,4,10,Champions
+C0882,27,3,35126.0,4,2,2,8,Loyal Customers
+C0883,92,4,110108.5,3,3,3,9,Loyal Customers
+C0884,89,2,18108.0,3,1,1,5,At Risk
+C0885,100,7,355618.0,3,4,4,11,Champions
+C0886,291,3,24126.0,1,2,1,4,At Risk
+C0887,48,3,114655.0,4,2,3,9,Loyal Customers
+C0888,272,3,29210.0,1,2,2,5,At Risk
+C0889,518,4,153139.5,1,3,4,8,Loyal Customers
+C0890,58,3,27609.0,3,2,2,7,Potential Loyalists
+C0891,301,1,20065.5,1,1,1,3,Lost Customers
+C0892,200,5,70515.0,2,4,3,9,Loyal Customers
+C0893,27,5,206993.0,4,4,4,12,Champions
+C0894,76,5,322318.0,3,4,4,11,Champions
+C0895,180,8,289744.5,2,4,4,10,Champions
+C0896,83,7,20790.5,3,4,1,8,Loyal Customers
+C0897,341,4,23258.0,1,3,1,5,At Risk
+C0898,156,5,90581.5,2,4,3,9,Loyal Customers
+C0899,29,6,54282.0,4,4,2,10,Champions
+C0900,174,4,30938.0,2,3,2,7,Potential Loyalists
+C0901,129,4,38935.5,3,3,2,8,Loyal Customers
+C0902,74,8,342138.0,3,4,4,11,Champions
+C0903,24,4,6616.0,4,3,1,8,Loyal Customers
+C0904,137,6,56502.5,2,4,2,8,Loyal Customers
+C0905,447,2,25075.0,1,1,1,3,Lost Customers
+C0906,28,2,11106.0,4,1,1,6,Potential Loyalists
+C0907,108,2,5805.0,3,1,1,5,At Risk
+C0908,43,6,52097.0,4,4,2,10,Champions
+C0909,32,4,60408.0,4,3,2,9,Loyal Customers
+C0910,430,3,146416.0,1,2,4,7,Potential Loyalists
+C0911,109,4,39034.5,3,3,2,8,Loyal Customers
+C0912,229,3,12719.5,2,2,1,5,At Risk
+C0913,63,5,274141.5,3,4,4,11,Champions
+C0914,324,3,39524.0,1,2,2,5,At Risk
+C0915,279,2,10035.0,1,1,1,3,Lost Customers
+C0916,120,4,14612.5,3,3,1,7,Potential Loyalists
+C0917,40,5,95940.0,4,4,3,11,Champions
+C0918,66,6,43011.0,3,4,2,9,Loyal Customers
+C0919,139,3,227086.0,2,2,4,8,Loyal Customers
+C0920,3,5,32078.0,4,4,2,10,Champions
+C0921,199,2,106647.0,2,1,3,6,Potential Loyalists
+C0922,16,5,150158.0,4,4,4,12,Champions
+C0923,192,5,88610.5,2,4,3,9,Loyal Customers
+C0924,206,5,31606.0,2,4,2,8,Loyal Customers
+C0925,8,5,77240.0,4,4,3,11,Champions
+C0926,377,3,18894.0,1,2,1,4,At Risk
+C0927,38,3,76316.0,4,2,3,9,Loyal Customers
+C0928,30,6,286623.5,4,4,4,12,Champions
+C0929,57,5,45755.0,3,4,2,9,Loyal Customers
+C0930,97,8,97625.0,3,4,3,10,Champions
+C0931,75,3,11313.0,3,2,1,6,Potential Loyalists
+C0932,314,7,152179.5,1,4,4,9,Loyal Customers
+C0933,216,6,120491.0,2,4,3,9,Loyal Customers
+C0934,6,3,114316.5,4,2,3,9,Loyal Customers
+C0935,248,5,12571.0,2,4,1,7,Potential Loyalists
+C0936,232,5,18615.5,2,4,1,7,Potential Loyalists
+C0937,348,2,35392.0,1,1,2,4,At Risk
+C0938,66,3,7443.0,3,2,1,6,Potential Loyalists
+C0939,194,3,7951.0,2,2,1,5,At Risk
+C0940,131,6,157428.0,2,4,4,10,Champions
+C0941,42,4,157053.0,4,3,4,11,Champions
+C0942,165,7,65439.5,2,4,3,9,Loyal Customers
+C0943,11,3,11381.5,4,2,1,7,Potential Loyalists
+C0944,237,3,119669.0,2,2,3,7,Potential Loyalists
+C0945,135,2,9681.0,2,1,1,4,At Risk
+C0946,58,4,49760.5,3,3,2,8,Loyal Customers
+C0947,202,4,162363.0,2,3,4,9,Loyal Customers
+C0948,87,4,78791.5,3,3,3,9,Loyal Customers
+C0949,230,4,173633.0,2,3,4,9,Loyal Customers
+C0950,650,1,1226.0,1,1,1,3,Lost Customers
+C0951,76,6,67097.0,3,4,3,10,Champions
+C0952,154,5,125710.0,2,4,4,10,Champions
+C0953,142,8,154151.5,2,4,4,10,Champions
+C0954,60,3,28905.0,3,2,2,7,Potential Loyalists
+C0955,126,4,31814.0,3,3,2,8,Loyal Customers
+C0956,16,5,114695.0,4,4,3,11,Champions
+C0957,398,3,71874.0,1,2,3,6,Potential Loyalists
+C0958,17,5,163309.5,4,4,4,12,Champions
+C0959,203,4,112158.0,2,3,3,8,Loyal Customers
+C0960,169,3,47332.0,2,2,2,6,Potential Loyalists
+C0961,203,4,16993.5,2,3,1,6,Potential Loyalists
+C0962,53,3,89449.0,4,2,3,9,Loyal Customers
+C0963,296,3,112458.0,1,2,3,6,Potential Loyalists
+C0964,192,3,185210.5,2,2,4,8,Loyal Customers
+C0965,203,4,33302.5,2,3,2,7,Potential Loyalists
+C0966,62,4,99852.0,3,3,3,9,Loyal Customers
+C0967,396,3,78084.5,1,2,3,6,Potential Loyalists
+C0968,122,7,52081.0,3,4,2,9,Loyal Customers
+C0969,39,6,128521.5,4,4,4,12,Champions
+C0970,159,3,42750.5,2,2,2,6,Potential Loyalists
+C0971,56,5,107601.5,3,4,3,10,Champions
+C0972,367,7,48709.0,1,4,2,7,Potential Loyalists
+C0973,681,1,3547.5,1,1,1,3,Lost Customers
+C0974,95,5,66061.0,3,4,3,10,Champions
+C0975,10,5,29212.0,4,4,2,10,Champions
+C0976,250,6,35256.0,2,4,2,8,Loyal Customers
+C0977,35,6,131132.5,4,4,4,12,Champions
+C0978,90,9,148248.5,3,4,4,11,Champions
+C0979,93,5,207945.0,3,4,4,11,Champions
+C0980,149,6,159787.5,2,4,4,10,Champions
+C0981,402,5,35093.0,1,4,2,7,Potential Loyalists
+C0982,181,2,13736.5,2,1,1,4,At Risk
+C0983,50,4,122280.0,4,3,3,10,Champions
+C0984,200,3,33802.5,2,2,2,6,Potential Loyalists
+C0985,222,4,244838.0,2,3,4,9,Loyal Customers
+C0986,126,3,27069.0,3,2,1,6,Potential Loyalists
+C0987,50,4,18121.0,4,3,1,8,Loyal Customers
+C0988,189,5,45448.0,2,4,2,8,Loyal Customers
+C0989,155,6,356132.0,2,4,4,10,Champions
+C0990,267,2,36941.5,1,1,2,4,At Risk
+C0991,204,9,145073.0,2,4,4,10,Champions
+C0992,63,6,41931.0,3,4,2,9,Loyal Customers
+C0993,140,6,83492.0,2,4,3,9,Loyal Customers
+C0994,29,4,25626.5,4,3,1,8,Loyal Customers
+C0995,146,5,120071.5,2,4,3,9,Loyal Customers
+C0996,29,5,82423.0,4,4,3,11,Champions
+C0997,360,4,49102.0,1,3,2,6,Potential Loyalists
+C0998,160,2,31739.0,2,1,2,5,At Risk
+C0999,229,2,24165.0,2,1,1,4,At Risk
+C1000,74,5,77589.0,3,4,3,10,Champions

@@ -1,0 +1,21 @@
+product_id,name,category,price
+P001,Laptop,Electronics,55000
+P002,Smartphone,Electronics,25000
+P003,Wireless Earbuds,Electronics,3500
+P004,Smartwatch,Electronics,12000
+P005,Bluetooth Speaker,Electronics,4500
+P006,Running Shoes,Fashion,3200
+P007,Formal Shirt,Fashion,1200
+P008,Denim Jeans,Fashion,1800
+P009,Handbag,Fashion,2500
+P010,Sunglasses,Fashion,900
+P011,Mixer Grinder,Home & Kitchen,4200
+P012,Air Fryer,Home & Kitchen,6500
+P013,Bed Sheets Set,Home & Kitchen,1500
+P014,Water Purifier,Home & Kitchen,8900
+P015,Yoga Mat,Sports,800
+P016,Dumbbells Set,Sports,2200
+P017,Cricket Bat,Sports,1600
+P018,Python Programming,Books,650
+P019,Data Science Book,Books,750
+P020,Novel - Bestseller,Books,350

@@ -1,0 +1,11 @@
+product_id,product_name,category,revenue,units_sold,orders
+P001,Laptop,Electronics,34548800.0,722,345
+P002,Smartphone,Electronics,16050500.0,733,356
+P004,Smartwatch,Electronics,7452480.0,705,359
+P014,Water Purifier,Home & Kitchen,5611895.0,719,366
+P012,Air Fryer,Home & Kitchen,3878160.0,686,328
+P005,Bluetooth Speaker,Electronics,2737935.0,690,346
+P011,Mixer Grinder,Home & Kitchen,2729706.0,744,370
+P006,Running Shoes,Fashion,1970240.0,706,349
+P003,Wireless Earbuds,Electronics,1884435.0,617,317
+P009,Handbag,Fashion,1464300.0,672,340
